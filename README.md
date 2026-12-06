@@ -1,6 +1,6 @@
 # YouTube Shorts Assistant 🎬
 
-**Version 1.1.0** · [Changelog](CHANGELOG.md)
+**Version 1.2.0** · [Changelog](CHANGELOG.md)
 
 A **YouTube Shorts team lead for Claude**: 4 Claude skills that run your Shorts channels from ideas and scripts to policy checks and weekly reports.
 
@@ -27,7 +27,20 @@ Research from November 2026:
 
 ## Install
 
-**Claude Code:**
+**Claude Code (plugin):**
+
+```
+/plugin marketplace add yilmazkavakcioglu/youtube-shorts-assistant
+/plugin install youtube-shorts-assistant@yilmaz-shorts-tools
+```
+
+**Any agent (npx skills):**
+
+```bash
+npx skills add yilmazkavakcioglu/youtube-shorts-assistant
+```
+
+**Manual copy:**
 
 ```bash
 git clone https://github.com/yilmazkavakcioglu/youtube-shorts-assistant.git
@@ -54,7 +67,7 @@ Issues and pull requests are welcome, especially updates when YouTube changes it
 
 ## Author
 
-Made by **Yılmaz Kavakçıoğlu**: designer and digital marketer with 6–7 years in brand identity, advertising and digital marketing.
+Made by **Yılmaz Kavakçıoğlu**: art director and content creator based in Istanbul, working on brand identity, visual systems and AI-powered creative workflows.
 
 - GitHub: [@yilmazkavakcioglu](https://github.com/yilmazkavakcioglu)
 - LinkedIn: [yilmazkavakcioglu](https://www.linkedin.com/in/yilmazkavakcioglu/)

@@ -1,0 +1,9 @@
+{
+  "name": "youtube-shorts-assistant",
+  "version": "1.2.0",
+  "description": "A YouTube Shorts team lead for Claude: ideas, hooks, scripts, policy checks and weekly reports. 4 skills built on 2026 research.",
+  "author": { "name": "Yılmaz Kavakçıoğlu", "url": "https://github.com/yilmazkavakcioglu" },
+  "homepage": "https://github.com/yilmazkavakcioglu/youtube-shorts-assistant",
+  "repository": "https://github.com/yilmazkavakcioglu/youtube-shorts-assistant",
+  "license": "MIT"
+}

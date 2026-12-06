@@ -1,0 +1,12 @@
+{
+  "name": "yilmaz-shorts-tools",
+  "description": "YouTube Shorts skills by Yılmaz Kavakçıoğlu",
+  "owner": { "name": "Yılmaz Kavakçıoğlu", "url": "https://github.com/yilmazkavakcioglu" },
+  "plugins": [
+    {
+      "name": "youtube-shorts-assistant",
+      "source": "./",
+      "description": "A YouTube Shorts team lead for Claude: ideas, hooks, scripts, policy checks and weekly reports."
+    }
+  ]
+}

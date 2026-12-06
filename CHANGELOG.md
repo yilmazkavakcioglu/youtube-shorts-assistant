@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.2.0 (December 6, 2026)
+
+Packaging update, no change to skill content.
+
+- Installable as a Claude Code plugin (`.claude-plugin/plugin.json`, `marketplace.json`)
+- README: plugin, `npx skills` and manual install paths; updated author section
+
 ## v1.1.0 (November 27, 2026)
 
 Research update across monetization, global reach, discovery, publishing and search.
