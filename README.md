@@ -13,6 +13,32 @@ A **YouTube Shorts team lead for Claude**: 4 Claude skills that run your Shorts 
 | `shorts-script` | 3 hook options, second-by-second scripts, titles, descriptions, Reels/TikTok versions. |
 | `shorts-policy-check` | Pre-publish risk review against YouTube's monetization policies. |
 
+## Example
+
+> **You:** Write a script about why phone batteries die faster in the cold. Channel: everyday science, English, 30 seconds.
+>
+> **Claude (with `shorts-script`):**
+>
+> **Hook options**
+> 1. *Visual:* breath fogging in front of a phone at 100%, then it drops to 12%. *Line:* "This phone lost 88% in one minute outside. Here's why." *On-screen:* "100% → 12%"
+> 2. *Visual:* phone in a freezer bag next to an ice cube. *Line:* "Never charge your phone like this in winter."
+> 3. *Visual:* a hand warming the phone, battery jumps back up. *Line:* "Your battery isn't dead. It's just cold."
+>
+> **Script (option 1)**
+>
+> | Sec | Visual | Voice | On-screen text |
+> |---|---|---|---|
+> | 0-3 | Phone drops from 100% to 12% | "This phone lost 88% in one minute outside. Here's why." | 100% → 12% |
+> | 3-9 | Animated cutaway of ions moving | "Inside, lithium ions move through liquid. Cold makes that liquid thick." | Cold = slow ions |
+> | 9-17 | Meter dropping under load | "Slow ions can't keep up, so the phone reads the voltage as nearly empty." | Voltage sag |
+> | 17-26 | Hand warms phone, % climbs | "Warm it up and the charge comes back. Nothing was lost." | It comes back |
+> | 26-30 | Back to the fogging breath | "So keep it in an inside pocket." | Inside pocket |
+>
+> **Title:** Why Phone Batteries Die in the Cold · **Hashtags:** #phonebattery #science #Shorts
+> **Policy flag:** no AI voice or realistic AI visuals, so no AI label needed.
+
+*Illustrative example of the output format, not a recorded session.*
+
 ## What it's built on
 
 Research from November 2026:
